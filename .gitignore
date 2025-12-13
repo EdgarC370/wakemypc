@@ -1,0 +1,21 @@
+# Android build outputs
+app/build/
+build/
+
+# Gradle wrapper
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+local.properties
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
