@@ -22,7 +22,7 @@
             android:id="@+id/editMac"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="PC MAC (e.g. 04:7C:16:00:4D:13)"
+            android:hint="PC MAC (e.g. AA:BB:CC:DD:EE:FF)"
             android:inputType="textNoSuggestions" />
 
         <!-- Local WOL broadcast -->
